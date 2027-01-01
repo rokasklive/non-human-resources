@@ -1,0 +1,30 @@
+name: validate
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate plugin manifests
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+
+      - name: Validate the marketplace and the plugin
+        run: node scripts/validate.mjs
+
+      - name: Validate with the Claude Code CLI
+        run: |
+          npm install -g @anthropic-ai/claude-code@2.1.358
+          claude plugin validate --strict .
+          claude plugin validate --strict --profile directory plugins/opengrok

@@ -1,0 +1,22 @@
+{
+  "name": "non-human-resources",
+  "description": "Agent plugins for code intelligence and developer tools.",
+  "owner": {
+    "name": "Rokas Kučinskas",
+    "url": "https://github.com/rokasklive"
+  },
+  "plugins": [
+    {
+      "name": "opengrok",
+      "source": "./plugins/opengrok",
+      "description": "Search, navigate and read source code in an OpenGrok server. Requires an OpenGrok server.",
+      "category": "Development",
+      "tags": [
+        "opengrok",
+        "code-search",
+        "source-code",
+        "mcp"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "opengrok",
+  "version": "0.1.0",
+  "description": "Search, navigate and read source code in an OpenGrok server. Requires an OpenGrok server.",
+  "author": {
+    "name": "Rokas Kučinskas",
+    "url": "https://github.com/rokasklive"
+  },
+  "homepage": "https://github.com/rokasklive/opengrok-go-mcp#readme",
+  "repository": "https://github.com/rokasklive/opengrok-go-mcp",
+  "license": "MIT",
+  "keywords": [
+    "opengrok",
+    "code-search",
+    "source-code",
+    "mcp"
+  ]
+}

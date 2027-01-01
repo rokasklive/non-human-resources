@@ -1,0 +1,36 @@
+{
+  "name": "opengrok",
+  "displayName": "OpenGrok",
+  "version": "0.1.0",
+  "description": "Search, navigate and read source code in an OpenGrok server. Requires an OpenGrok server.",
+  "author": {
+    "name": "Rokas Kučinskas",
+    "url": "https://github.com/rokasklive"
+  },
+  "homepage": "https://github.com/rokasklive/opengrok-go-mcp#readme",
+  "repository": "https://github.com/rokasklive/opengrok-go-mcp",
+  "license": "MIT",
+  "keywords": [
+    "opengrok",
+    "code-search",
+    "source-code",
+    "mcp"
+  ],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://github.com/rokasklive/opengrok-go-mcp#readme",
+  "supportUrl": "https://github.com/rokasklive/opengrok-go-mcp/issues",
+  "userConfig": {
+    "opengrok_base_url": {
+      "type": "string",
+      "title": "OpenGrok address",
+      "description": "Address of your OpenGrok start page, such as https://opengrok.example.com/source",
+      "required": true
+    },
+    "opengrok_api_token": {
+      "type": "string",
+      "title": "OpenGrok API token (optional)",
+      "description": "Either \"Bearer <token>\" or \"Basic <user>:<password>\". Leave empty to log in through the browser page or a saved login.",
+      "sensitive": true
+    }
+  }
+}
