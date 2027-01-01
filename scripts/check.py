@@ -23,9 +23,15 @@ if paths != {p["name"]: p["source"]["path"] for p in codex["plugins"]}:
 
 for name, path in paths.items():
     shared, own = load(f"{path}/plugin.json"), load(f"{path}/.claude-plugin/plugin.json")
-    for field in ("name", "version", "displayName", "description", "license"):
+    for field in ("name", "version", "description", "license"):
         if shared.get(field) != own.get(field):
             errors.append(f"{name}: {field} differs between the two plugin.json files")
+    shown = shared["extensions"]["com.openai"]["interface"]
+    if shown["displayName"] != own["displayName"]:
+        errors.append(f"{name}: displayName differs between the two plugin.json files")
+    for icon in (own["icon"], shown["logo"], shown["composerIcon"]):
+        if not (root / path / icon).is_file():
+            errors.append(f"{name}: no file {icon}")
     if not (root / path / "LICENSE").is_file():  # only this folder is installed
         errors.append(f"{name}: no LICENSE")
     if shared["name"] != name:

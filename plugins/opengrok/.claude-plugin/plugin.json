@@ -1,12 +1,13 @@
 {
   "name": "opengrok",
   "displayName": "OpenGrok",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Search, read and cite source code that is indexed in OpenGrok",
   "author": { "name": "rokasklive", "url": "https://github.com/rokasklive" },
   "homepage": "https://github.com/rokasklive/opengrok-go-mcp",
   "repository": "https://github.com/rokasklive/non-human-resources",
   "license": "MIT",
+  "icon": "./assets/icon.png",
   "keywords": ["opengrok", "code-search", "mcp"],
   "mcpServers": {
     "opengrok": { "command": "${CLAUDE_PLUGIN_ROOT}/bin/opengrok-go-mcp" }
