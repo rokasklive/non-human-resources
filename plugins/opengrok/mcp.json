@@ -6,7 +6,7 @@
       "command": "go",
       "args": [
         "run",
-        "github.com/rokasklive/opengrok-go-mcp/cmd/opengrok-go-mcp@v0.8.0-beta.1"
+        "github.com/rokasklive/opengrok-go-mcp/cmd/opengrok-go-mcp@v0.8.0-beta.2"
       ]
     }
   }
