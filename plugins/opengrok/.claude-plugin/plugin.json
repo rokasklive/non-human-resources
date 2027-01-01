@@ -1,7 +1,7 @@
 {
   "name": "opengrok",
   "displayName": "OpenGrok",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "Search, read and cite source code that is indexed in OpenGrok",
   "author": { "name": "rokasklive", "url": "https://github.com/rokasklive" },
   "homepage": "https://github.com/rokasklive/opengrok-go-mcp",
