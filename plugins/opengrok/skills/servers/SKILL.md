@@ -9,6 +9,8 @@ Call the tool `opengrok_servers` of the MCP server `opengrok-go-mcp`. It opens t
 If there is no such tool, do not guess why. Find the reason and tell the user:
 
 1. Look in the settings of the client for another MCP server with the name `opengrok-go-mcp`. It takes the place of the one in this plugin, also when it is disabled.
-2. If there is none, run `bin/opengrok-go-mcp --version` in the folder of this plugin, two folders above this file, and show the error that it prints.
+2. If there is none, run `bin/opengrok-go-mcp --version` in the folder of this plugin, two folders above this file, and show the error that it prints, with the next step that it names. On Windows, run `bin\opengrok-go-mcp.cmd --version`.
+   If your commands have no network access, a failed download says nothing about the cause: ask the user to run the command.
+3. If it prints a version, the server works now. Tell the user to start a new chat, because the client starts it only then.
 
 Never ask for a password or token in the chat. The page asks for it.

@@ -9,7 +9,7 @@ Use the local checkout for its own files. Use OpenGrok for code that is not ther
 
 ## Search
 
-1. Find the project with `opengrok_projects` (`operation=list`) if the user did not name one. Do not guess it from the name of the local repository.
+1. Find the project with `opengrok_projects` (`operation=list`) if you do not know it from the user or an earlier result. Do not guess it from the name of the local repository.
 2. Search with `opengrok_search` (`operation=code`) for one distinctive identifier, not a sentence. Words must match completely: `timeout` does not find `WithTimeout`, but `*timeout*` does.
    - Where a symbol is defined: `opengrok_symbols` with `operation=definitions`.
    - Who uses it: `operation=references`, or `operation=find` for the definition and its uses in one call.
@@ -22,6 +22,15 @@ If a tool has a field `server`, the user has several OpenGrok servers. Use the o
 Read `warnings` in each response. `PROJECT_COPY_MAY_BE_OLD` and `NEWEST_COMMIT_UNKNOWN` mean that the real code can be newer: say so in the answer. Nothing found does not prove that something does not exist.
 
 OpenGrok searches text and ctags symbols. It has no call graph, so check a relationship in the source before you state it.
+
+## If there are no OpenGrok tools
+
+The server did not start, often because its download at the first start failed. Do not answer from memory instead. Find the reason:
+
+1. Look in the settings of the client for another MCP server with the name `opengrok-go-mcp`. It takes the place of the one in this plugin, also when it is disabled.
+2. If there is none, run `bin/opengrok-go-mcp --version` in the folder of this plugin, two folders above this file. On Windows, run `bin\opengrok-go-mcp.cmd --version`. It tries the download again. Show the user the error that it prints, with the next step that it names.
+   If your commands have no network access, a failed download says nothing about the cause: ask the user to run the command.
+3. If it prints a version, the server works now. Tell the user to start a new chat, because the client starts it only then.
 
 ## Set up
 
