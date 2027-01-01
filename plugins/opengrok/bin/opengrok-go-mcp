@@ -1,0 +1,44 @@
+#!/bin/sh
+# Starts opengrok-go-mcp. The first start downloads the version in VERSION from
+# its GitHub release and runs it only if it matches checksums.txt.
+# Everything but the program itself writes to stderr, because stdout is for MCP.
+set -eu
+dir=$(CDPATH='' cd -- "$(dirname -- "$0")" && pwd)
+version=$(cat "$dir/VERSION")
+
+fail() {
+	echo "opengrok plugin: $1" >&2
+	exit 1
+}
+
+case $(uname -s) in
+Darwin) os=darwin ;;
+Linux) os=linux ;;
+MINGW* | MSYS* | CYGWIN*) exec "$dir/opengrok-go-mcp.cmd" "$@" ;;
+*) fail "there is no program for $(uname -s)" ;;
+esac
+case $(uname -m) in
+arm64 | aarch64) arch=arm64 ;;
+x86_64 | amd64) arch=amd64 ;;
+*) fail "there is no program for $(uname -m)" ;;
+esac
+
+home=${XDG_CACHE_HOME:-$HOME/.cache}/opengrok-go-mcp/$version
+program=$home/opengrok-go-mcp
+if [ ! -x "$program" ]; then
+	archive=opengrok-go-mcp_${version#v}_${os}_$arch.tar.gz
+	mkdir -p "$home"
+	new=$(mktemp -d "$home/new.XXXXXX") # two clients can start at the same time
+	trap 'rm -rf "$new"' EXIT
+	curl -fsSL --proto '=https' --max-time 120 -o "$new/$archive" \
+		"https://github.com/rokasklive/opengrok-go-mcp/releases/download/$version/$archive" >&2 ||
+		fail "the download of $archive failed"
+	grep "  $archive\$" "$dir/checksums.txt" >"$new/sum" || fail "checksums.txt does not have $archive"
+	if command -v sha256sum >/dev/null; then check=sha256sum; else check='shasum -a 256'; fi
+	(cd "$new" && $check -c sum) >&2 || fail "$archive is not the file that was released, so it was not started"
+	tar -xzf "$new/$archive" -C "$new" opengrok-go-mcp >&2
+	mv -f "$new/opengrok-go-mcp" "$program"
+	rm -rf "$new"
+	trap - EXIT
+fi
+exec "$program" "$@"
