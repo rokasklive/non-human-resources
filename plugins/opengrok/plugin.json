@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "opengrok",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Search, read and cite source code that is indexed in OpenGrok",
   "author": { "name": "rokasklive", "url": "https://github.com/rokasklive" },
   "homepage": "https://github.com/rokasklive/opengrok-go-mcp",

@@ -1,6 +1,6 @@
 {
   "name": "opencode-opengrok",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Search, read and cite source code that is indexed in OpenGrok",
   "type": "module",
   "license": "MIT",
