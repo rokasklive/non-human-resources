@@ -26,6 +26,9 @@ for name, path in paths.items():
     for field in ("name", "version", "description", "license"):
         if shared.get(field) != own.get(field):
             errors.append(f"{name}: {field} differs between the two plugin.json files")
+    for field in ("version", "description", "license"):
+        if shared.get(field) != load(f"{path}/package.json").get(field):  # for OpenCode
+            errors.append(f"{name}: {field} differs between plugin.json and package.json")
     shown = shared["extensions"]["com.openai"]["interface"]
     if shown["displayName"] != own["displayName"]:
         errors.append(f"{name}: displayName differs between the two plugin.json files")
