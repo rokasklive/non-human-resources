@@ -19,7 +19,8 @@ runs it if its checksum is the one in this plugin. It works on macOS, Linux and 
 ## Release a new server version
 
 `scripts/set-server-version.sh v0.8.1` in the root of this repository sets the version and its checksums. Then raise `version`
-in both `plugin.json` files, because clients update only if it changes.
+in both `plugin.json` files, because clients update only if it changes, and add an entry for it to the [changelog](CHANGELOG.md).
+`scripts/check.py` fails without one.
 
 ## License
 

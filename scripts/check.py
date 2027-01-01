@@ -34,6 +34,9 @@ for name, path in paths.items():
             errors.append(f"{name}: no file {icon}")
     if not (root / path / "LICENSE").is_file():  # only this folder is installed
         errors.append(f"{name}: no LICENSE")
+    changelog = root / path / "CHANGELOG.md"
+    if not changelog.is_file() or f"\n## [{shared['version']}] - " not in changelog.read_text():
+        errors.append(f"{name}: CHANGELOG.md has no entry for {shared['version']}")
     if shared["name"] != name:
         errors.append(f"{name}: plugin.json has the name {shared['name']}")
 
