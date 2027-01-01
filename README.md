@@ -33,7 +33,7 @@ claude plugin update opengrok@non-human-resources
 codex plugin marketplace upgrade non-human-resources
 ```
 
-Restart the client after an install or update.
+Start a new chat after an install or update.
 
 ## License
 

@@ -5,7 +5,7 @@ Lets a coding agent search, read and cite source code on your OpenGrok server. I
 
 ## Set up
 
-1. Install the plugin and restart your client.
+1. Install the plugin and start a new chat.
 2. Use the command `/opengrok:servers` in Claude Code, or ask "Open my OpenGrok servers" in any client. A page opens in your browser.
 3. Add the address of your OpenGrok there, and log in if it asks.
 
