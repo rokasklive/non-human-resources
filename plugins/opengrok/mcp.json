@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "opengrok": {
+      "type": "stdio",
+      "command": "./bin/opengrok-go-mcp"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "opengrok",
+  "version": "0.1.0",
+  "displayName": "OpenGrok",
+  "description": "Search, read and cite source code that is indexed in OpenGrok",
+  "author": { "name": "rokasklive", "url": "https://github.com/rokasklive" },
+  "homepage": "https://github.com/rokasklive/opengrok-go-mcp",
+  "repository": "https://github.com/rokasklive/non-human-resources",
+  "license": "MIT",
+  "keywords": ["opengrok", "code-search", "mcp"]
+}

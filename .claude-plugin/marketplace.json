@@ -1,0 +1,12 @@
+{
+  "name": "non-human-resources",
+  "owner": { "name": "rokasklive", "url": "https://github.com/rokasklive" },
+  "description": "Plugins that help coding agents do their job",
+  "plugins": [
+    {
+      "name": "opengrok",
+      "source": "./plugins/opengrok",
+      "description": "Search, read and cite source code that is indexed in OpenGrok"
+    }
+  ]
+}
