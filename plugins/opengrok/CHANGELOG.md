@@ -3,6 +3,10 @@
 Changes of the OpenGrok plugin. Those of the server that it starts are in the
 [changelog of opengrok-go-mcp](https://github.com/rokasklive/opengrok-go-mcp/blob/main/CHANGELOG.md).
 
+## [0.2.1] - 2027-01-01
+
+- Starts the server version v0.8.0. If a saved login cannot be read, it says so, and how to use it again.
+
 ## [0.2.0] - 2027-01-01
 
 - Works in OpenCode 2, and in OpenCode 1 from a local copy. `/opengrok-servers` opens the page for the servers there.
