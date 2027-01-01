@@ -1,6 +1,6 @@
-daf70afb48cb6343c324738446238bdc56cd386f63113494e333f8e8b743c322  opengrok-go-mcp_0.8.0-beta.3_darwin_amd64.tar.gz
-30205c4e5966c04bea642dd97cf4261ea4a898693c536dc00401d09d2c2ae16c  opengrok-go-mcp_0.8.0-beta.3_darwin_arm64.tar.gz
-7ed9fa38567b95abe81645347766cbba3035db8b1b335648486faadaca75b527  opengrok-go-mcp_0.8.0-beta.3_linux_amd64.tar.gz
-f47ece09ba52e90c709f8d1c50843d8d5a1b7fd57968c220f0f8a1fed93bcbaf  opengrok-go-mcp_0.8.0-beta.3_linux_arm64.tar.gz
-d08bcef859b3ef49c0d2e9227e1d15141d5536e7eb1aeac91acb02ca07e147d0  opengrok-go-mcp_0.8.0-beta.3_windows_amd64.zip
-9eda4c903b2a149215bfdf1e03236c1294c714acf51aae5908a5cfb582694406  opengrok-go-mcp_0.8.0-beta.3_windows_arm64.zip
+89343b863934df564210a29828974393185f02ee4cf1bd531631d8969d1fc5da  opengrok-go-mcp_0.8.0-beta.4_darwin_amd64.tar.gz
+4e2f86330e0ecc4a43a589ebe27e9fdfe15512bdbea18fcbdc2f2162bdbebb95  opengrok-go-mcp_0.8.0-beta.4_darwin_arm64.tar.gz
+61a156b3cfa44c7abf973667da20bdbfee54d60accd6fe6b526c7e5d32cd14ff  opengrok-go-mcp_0.8.0-beta.4_linux_amd64.tar.gz
+4adc2cc2bdb44dc0f1baa1037a8ac3732c0535f34f88b0863f4772c9b6a75f60  opengrok-go-mcp_0.8.0-beta.4_linux_arm64.tar.gz
+89170c091b2f50275ecfb39707f9945f23ed194ba4a4fc266ff3aa5a0792e905  opengrok-go-mcp_0.8.0-beta.4_windows_amd64.zip
+a92cdbcee4159d9150c59da7e90946ac50360d7ae78af51ceac601e6c71721e9  opengrok-go-mcp_0.8.0-beta.4_windows_arm64.zip
